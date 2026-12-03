@@ -18,7 +18,7 @@
     "abseil-cpp": {
         "unstable": "20260817.0",
         "release": "20260817.0",
-        "commit": "01a1f543aabc7426938497494be764d49ca624ad"
+        "commit": "26d9d0dedeffb6c104276ce4ee751d4642d7b9fc"
     },
     "accountsservice": {
         "release": "26.27.3",
@@ -74,7 +74,7 @@
     },
     "apache": {
         "release": "2.4.71",
-        "commit": "bd5057323b4ff32eacf494ad1cbdf801fc2016ef"
+        "commit": "01aaa1634403fba8ad857256e9b983d47f14a958"
     },
     "appstream-glib": {
         "release": "0.8.4",
@@ -94,7 +94,7 @@
     },
     "aquamarine": {
         "release": "0.16.0",
-        "commit": "bc837c9f16d5e10f5ba9141a9170118b8c6fb084"
+        "commit": "1bd2a6081e23831529ce2690611fa58932d4945e"
     },
     "aria2": {
         "release": "1.37.0",
@@ -114,7 +114,7 @@
     "at-spi2-core": {
         "unstable": "2.62.2",
         "release": "2.62.2",
-        "commit": "3455c6d1a234335b3c83d7eb6ce22f9a31b79e2e"
+        "commit": "3fa7928d0de9a5b3affd2ddcb5fa8a7c88d4eff8"
     },
     "attr": {
         "release": "2.6.0",
@@ -125,8 +125,8 @@
         "commit": "282d01da5a738af1b9b0b724f0b989e51bfe3ba3"
     },
     "audit": {
-        "release": "4.2.1",
-        "commit": "dbd3fd469894fbd1170248b9fdd58ee972381419"
+        "release": "4.2.2",
+        "commit": "b8873e9afc7b789c9cdf053cd88d6cf31a9ba350"
     },
     "autoconf-archive": {
         "release": "2026.11.11"
@@ -178,11 +178,11 @@
     "bind-utils": {
         "unstable": "9.21.28",
         "release": "9.20.31",
-        "commit": "e4c4e51e5fc79cf3cabb68216cc332651253ee3b"
+        "commit": "a5c3014ebb5803bfa852cb65de50c0e4f4508a1e"
     },
     "binutils": {
         "release": "2.47",
-        "commit": "10070d2c08839e6739f03fc6dbc36c7789025b73"
+        "commit": "ac599727c74cd13d5fc169f3494bd60dad99a0f5"
     },
     "bison": {
         "release": "3.8.2"
@@ -191,7 +191,7 @@
         "4.5": "4.5.17",
         "4.2": "4.2.23",
         "release": "5.3.0",
-        "commit": "e8a26b36045722958886b883424fa0d66e330b1f"
+        "commit": "51b5668e16b19e2f9a10c8e620f099f3316d53ae"
     },
     "blfs": {
         "release": "13.1",
@@ -277,7 +277,7 @@
     "c-ares": {
         "unstable": "1.34.9",
         "release": "1.34.9",
-        "commit": "f1342b30bcc68e3d2cad9d3a9ef9c11f245ae023"
+        "commit": "12249d2744b99d1f1e0553751166cd934185a4c8"
     },
     "cargo-c": {
         "release": "0.10.28",
@@ -346,7 +346,7 @@
     "cmake": {
         "unstable": "4.5.1",
         "release": "4.5.1",
-        "commit": "7177eba5896ef80f6a0bc50be3cd6a1f17274c81"
+        "commit": "b6549a22b0906943ccd760fe8c64e9df1a0f9fb2"
     },
     "cmark": {
         "release": "0.31.2",
@@ -411,11 +411,11 @@
     "curl": {
         "unstable": "8.23.0",
         "release": "8.23.0",
-        "commit": "85dbcf59dbf69e905569db68a568d806384017c7"
+        "commit": "3bc821130fe06bed4ede783fc5812afdb599894f"
     },
     "cyrus-sasl": {
         "release": "2.1.28",
-        "commit": "5bdb1fd75ddba56a9ae5e94adfac9dc6955e4574"
+        "commit": "e57650f81ffc8370ae51034f9f99b238771d70e1"
     },
     "cython": {
         "unstable": "3.3.2",
@@ -428,7 +428,7 @@
     },
     "dav1d": {
         "release": "1.5.5",
-        "commit": "55ebf6342c95b8a27cdcea89aec315a153e3688e"
+        "commit": "38b9354076e9a1e3a8277a0a79ca5fac5f059b36"
     },
     "dbus-glib": {
         "release": "0.116",
@@ -437,7 +437,7 @@
     "dbus": {
         "unstable": "1.16.4",
         "release": "1.16.4",
-        "commit": "484f24ba02c0f38401632d017a7d0b630ce33ce3"
+        "commit": "5d0e7d658ef329d3f5c4e57b44214b21628038ae"
     },
     "dconf": {
         "unstable": "51.0",
@@ -482,7 +482,7 @@
     "dolphin": {
         "unstable": "26.11.90",
         "release": "26.08.3",
-        "commit": "78fe98fa5307c599c32887849a63cf2e7a434496"
+        "commit": "3606c14e8f8d04b509ed06edb193d2f1848fd8ea"
     },
     "dos2unix": {
         "release": "7.5.7",
@@ -503,7 +503,7 @@
     },
     "doxygen": {
         "release": "1.18.0",
-        "commit": "0d39e108304e9d94573b26ddbbdd72acc2d95420"
+        "commit": "c28bb6bf12266ea89d8e07b1147c07aaf2f180bf"
     },
     "dragon": {
         "release": "1.2.0",
@@ -535,7 +535,7 @@
     },
     "dxvk": {
         "release": "3.2",
-        "commit": "736e80bedeb48a74c882fef0f96745eacd694b4e"
+        "commit": "04891d8a9206b57c35c5549860289453289ff135"
     },
     "e2fsprogs": {
         "release": "1.47.4",
@@ -593,7 +593,7 @@
     "emacs": {
         "unstable": "31.2-rc1",
         "release": "31.1",
-        "commit": "23dceb61f3dfc3c726c8c6752b274d0e62147d35"
+        "commit": "585aa1985699e0b8b4c8cbe3e5b6df6edcbc0f6d"
     },
     "enchant": {
         "release": "2.8.21",
@@ -697,7 +697,7 @@
     },
     "fd": {
         "release": "10.5.2",
-        "commit": "c7b1b2ea368431541c30f230601a6ed2f3307e7b"
+        "commit": "84821c4fb548a925fefb3d779b8d073eba411bb3"
     },
     "feh": {
         "release": "3.13.1",
@@ -716,7 +716,7 @@
         "3": "3.4.14",
         "2": "2.8.22",
         "release": "9.1",
-        "commit": "979c397ce79b02448f1b6976cf981f6e70fa96d0"
+        "commit": "58a29a16afdec9ac4d3ad4f35e3efc64029d6d6a"
     },
     "fftw": {
         "unstable": "3.3.11",
@@ -725,7 +725,7 @@
     },
     "file": {
         "release": "5.48",
-        "commit": "0eec8fb06c7cdfb03f6f007ce2e116d6590ff5dd"
+        "commit": "86483e44581f05bbee0367728fabba8736ddaee0"
     },
     "findutils": {
         "release": "4.11.0"
@@ -734,7 +734,7 @@
         "unstable": "162.0b5",
         "esr": "153.8.0esr",
         "release": "161.0.1",
-        "commit": "a679afeb4aa038620d2b16694e945eac70d5cad8"
+        "commit": "accdc6afc6fa8c18b9d0f5a7eb6ad7507326f5ea"
     },
     "fish": {
         "release": "4.9.3",
@@ -747,7 +747,7 @@
     "flatpak": {
         "unstable": "1.19.4",
         "release": "1.18.6",
-        "commit": "49440b8f61275eb3af57bfc2c48088bf0b61067b"
+        "commit": "ceef58362e932699f7da50baf0d2818268922010"
     },
     "flex": {
         "unstable": "2.7.15",
@@ -816,7 +816,7 @@
     },
     "forgejo": {
         "release": "17.0.2",
-        "commit": "5e84bc43b91b6883579f9674faf714bb2cca48ca"
+        "commit": "db8138a8c275a5d21a48b37f0b6505451e82c649"
     },
     "freebee": {
         "commit": "f82ac6325632e66f9771656a4064455155e25dbb"
@@ -853,7 +853,7 @@
     "gcc": {
         "unstable": "17",
         "release": "16.2.0",
-        "commit": "8ac259a759eec16e6b7afd33717f179afd0ae5d1"
+        "commit": "0b526284fa1a059a18096f0905519710b93fb69b"
     },
     "gcr": {
         "release": "4.4.1",
@@ -874,7 +874,7 @@
     },
     "gdb": {
         "release": "18.1",
-        "commit": "10070d2c08839e6739f03fc6dbc36c7789025b73"
+        "commit": "ac599727c74cd13d5fc169f3494bd60dad99a0f5"
     },
     "gd/cleanstartpos": {
         "unstable": "2.2.1",
@@ -904,7 +904,7 @@
     "gd/geode": {
         "unstable": "6.1.0",
         "release": "6.1.0",
-        "commit": "bd6d745246e4895120852414b2d6119824b1326b"
+        "commit": "c7263c63785e0b87c920c33a58b364385523996c"
     },
     "gd/gmd-api": {
         "unstable": "1.5.0",
@@ -924,7 +924,7 @@
     "gdk-pixbuf": {
         "unstable": "2.44.8",
         "release": "2.44.8",
-        "commit": "ff4acb5b5c9a8ac29667235ec1626c996dec84de"
+        "commit": "1c4d44430bc86f5842c96dbcc702168ceabc0bcf"
     },
     "gd/level-thumbnails": {
         "unstable": "2.6.1",
@@ -972,7 +972,7 @@
     "ghostscript": {
         "unstable": "10.08.0",
         "release": "10.08.0",
-        "commit": "7b69181916d47614abd4d930a8562fba601d4034"
+        "commit": "2cde312f4554b42da25436671ac79ae75818363f"
     },
     "giflib": {
         "release": "6.1.3",
@@ -984,7 +984,7 @@
     },
     "github-cli": {
         "release": "2.106.0",
-        "commit": "88e8d7abc3e5b1429f05d6902e7da61b91f23f1b"
+        "commit": "fb00869956b14fb178f8d4070138ddd9e37c8f82"
     },
     "git": {
         "unstable": "2.98.0-rc0",
@@ -1017,7 +1017,7 @@
     "glibc": {
         "unstable": "2.44.9000",
         "release": "2.44",
-        "commit": "b5df8a8b1995a666b07a0272054e20d36703ec1b"
+        "commit": "13813d6a39c5d976a35ff0984aff8e7f668661ce"
     },
     "glibmm": {
         "release": "2.90.0",
@@ -1026,7 +1026,7 @@
     "glib-networking": {
         "unstable": "2.90.1",
         "release": "2.90.1",
-        "commit": "da9f1dc7d6b4a20ed1f6953d9b6f259fd65f5aa4"
+        "commit": "446f526f672b9493767ec95d028939558b3db040"
     },
     "glib": {
         "unstable": "2.91.0",
@@ -1052,7 +1052,7 @@
     },
     "gmime": {
         "release": "3.2.16",
-        "commit": "7338f406a18dd90f859cfbea0af89cdfca18a78c"
+        "commit": "cadd45e3388694b22ac21af1dd3ae6664601ac9b"
     },
     "gmmlib": {
         "release": "22.10.2",
@@ -1092,7 +1092,7 @@
     },
     "go/charm/bubbletea": {
         "release": "2.2.0",
-        "commit": "61462ec8dab90dc853fcbe9de2c1316db4b1e8dc"
+        "commit": "dd5ffc3f8966e8e8becb83c9316302b2ba3a5507"
     },
     "go/charm/freeze": {
         "release": "0.2.2",
@@ -1156,7 +1156,7 @@
     "go": {
         "unstable": "1.27.4",
         "release": "1.27.4",
-        "commit": "74f57fa2fc09dd419c7ec6e907f212c09de5edbf"
+        "commit": "1b7bab1ea8d5db8b3d22cdd3db7eb0d0df391287"
     },
     "gpep517": {
         "release": "23",
@@ -1191,7 +1191,7 @@
     },
     "graphviz": {
         "release": "16.1.2",
-        "commit": "676cfa2baf25639fdabe9cdaa4e64867728c7e10"
+        "commit": "9b8647ca6b2edf860394086a9f7366f727f8cc72"
     },
     "grep": {
         "release": "3.12"
@@ -1206,7 +1206,7 @@
     "grub": {
         "unstable": "2.16",
         "release": "2.16",
-        "commit": "7aa1ed802af0d95785ef0e5ea9059c9ddd09fdcc"
+        "commit": "59e4ff82dd19bf83ea7aa9cd54350acee39cb8d3"
     },
     "gsettings-desktop-schemas": {
         "unstable": "51.0",
@@ -1218,12 +1218,12 @@
     },
     "gspell": {
         "release": "1.14.6",
-        "commit": "d4c6cfdbb201d991e7121be75523e1b706cf0b3c"
+        "commit": "850bbc74c67eb8e90aff541cfd21ad8ce7d2840c"
     },
     "gstreamer": {
         "unstable": "1.29.2",
         "release": "1.28.9",
-        "commit": "2df1dd548f11eb36ba02be2510328ad3343346e4"
+        "commit": "8e6b473de1aa5c9822897fc0df3860675ff31670"
     },
     "gtk-doc": {
         "release": "1.37.1",
@@ -1291,7 +1291,7 @@
     },
     "helium": {
         "release": "0.22.6",
-        "commit": "af465ce017daafadf8cb8cbf8cf1816bd4a21e91"
+        "commit": "20bd70494bf30d9f24f2c7760dc30bb536237240"
     },
     "helix": {
         "release": "25.07.1",
@@ -1314,7 +1314,7 @@
     },
     "highway": {
         "release": "1.4.0",
-        "commit": "8b29db928abac505ca508030a2daa28e755e9654"
+        "commit": "0c6423f6aa9dea3777d0a96559b3e0e6ea66155d"
     },
     "htop": {
         "release": "3.5.3",
@@ -1338,15 +1338,15 @@
     },
     "hyprcursor": {
         "release": "0.1.14",
-        "commit": "781ab0ff3e1a639ffb60aec69ebe546c0142c695"
+        "commit": "fa65a384a972f12b6e6180e4a6bf15056dcca8ea"
     },
     "hyprgraphics": {
         "release": "0.7.0",
-        "commit": "7bc29738ea7f4cd0b658389b5a0480a191d5ba0e"
+        "commit": "c4493282526bd949a1a863648ca325fce6358919"
     },
     "hyprland-guiutils": {
         "release": "0.2.2",
-        "commit": "4290ffec8f84a3f36e0650bccf2865a32f1955e9"
+        "commit": "a22418b1adc73214421e0753e63620b4cf3e9fb5"
     },
     "hyprland-protocols": {
         "release": "0.8.0",
@@ -1362,23 +1362,23 @@
     },
     "hyprlang": {
         "release": "0.6.8",
-        "commit": "b2aaa231b68616025d61576592f2fb98490a2021"
+        "commit": "bdcf31008e804c40a9bc93e011d5bfb78fe8a92b"
     },
     "hyprtoolkit": {
         "release": "0.7.0",
-        "commit": "a543b335fa6fdaf660088af08848ab7bcca3382e"
+        "commit": "009f8b97ef331b0571f4df48af08f53ee173f8bf"
     },
     "hyprutils": {
         "release": "0.14.4",
-        "commit": "1bcbf83d34e4679f534ed4fac5ac4d7a683df3d8"
+        "commit": "6a28e10730d29eac68c70fb9497abe8303ab971d"
     },
     "hyprwayland-scanner": {
         "release": "0.4.6",
-        "commit": "62e62c1ca23da17612c6890d4ad2064f575643db"
+        "commit": "8878ccd08042c994c55bf9dcf07ad1bf89c44530"
     },
     "hyprwire": {
         "release": "0.3.1",
-        "commit": "e13bff373d0fc60e176f6dab237380622cd12e3a"
+        "commit": "b608f00efc11db31874a666e01b01ec176a025db"
     },
     "i3": {
         "release": "4.25.1",
@@ -1398,14 +1398,14 @@
     "icu": {
         "unstable": "79.1",
         "release": "79.1",
-        "commit": "b674817ec61e36f3e3604f463e3723c6a3f5e62c"
+        "commit": "ea0e582a10b74554900fff20216e25cb5cdb3821"
     },
     "idle-lisa-emu": {
         "release": "26"
     },
     "imagemagick": {
         "release": "7.1.2.36",
-        "commit": "2da3d287dfd965532f66aec5a87bb39ce21588e9"
+        "commit": "5634ede2ae4196ca020d5e5beb55a2db0c996501"
     },
     "imv": {
         "release": "5.0.1",
@@ -1459,7 +1459,7 @@
     },
     "isl": {
         "release": "0.28",
-        "commit": "6243cb13d90d330672e51bc875576bd4aa269cf4"
+        "commit": "ed3d55c4e80287d8f50d48187d9ce517d97d1d82"
     },
     "iso-codes": {
         "release": "4.20.1",
@@ -1490,7 +1490,7 @@
         "commit": "27817ffbb6aa4ba9d3ef4601538c1f83a74de5b9"
     },
     "jdk": {
-        "unstable": "28.26",
+        "unstable": "29.0",
         "8": "8.522.u03",
         "21": "21.0.14.u5",
         "release": "26.u35",
@@ -1527,7 +1527,7 @@
     },
     "json-glib": {
         "release": "1.10.8",
-        "commit": "3ec1f2c70b60c2d3e9355761edfb8fe0a6c204c2"
+        "commit": "a28e66d694a4c2a4f4d79fbc60418da41f5f5ba3"
     },
     "jstest-sdl": {
         "commit": "710687344a8bd35553f0edf40469531c07b6ef31"
@@ -1535,11 +1535,11 @@
     "kate": {
         "unstable": "26.11.90",
         "release": "26.08.3",
-        "commit": "a6f08be146d98081e8e49330f9b0dc7b7ffd7dbb"
+        "commit": "83e6897ab1a600b45239bf9a1f12aca7b9f3795f"
     },
     "kbd": {
         "release": "2.10.0",
-        "commit": "84ec5ac65f60b372d4ab0f2da16596ee8cf1abf3"
+        "commit": "7c2538ca5eb72df3c36ba517bd60cb972141b2e2"
     },
     "kdsoap": {
         "release": "2.3.0",
@@ -1567,7 +1567,7 @@
     },
     "kirigami": {
         "release": "6.32.0",
-        "commit": "0cd5a5f63ba2014a9024eef386c9360b4232fe9a"
+        "commit": "f7c8b8d7b7b0bead03d6aefd5f3634759d9cbe18"
     },
     "kmod": {
         "release": "34.4",
@@ -1579,7 +1579,7 @@
     },
     "ksh": {
         "release": "1.0.10",
-        "commit": "8012d6245fa028a17feed209f14c035178a9ae8f"
+        "commit": "05f3129e9f2a65badd6c85291e32005fc32951a6"
     },
     "ladspa": {
         "release": "1.17"
@@ -1619,7 +1619,7 @@
     "libaom": {
         "unstable": "3.15.3",
         "release": "3.15.3",
-        "commit": "d91e90d7c8949f46f52ac321100f4b445837d70b"
+        "commit": "59c17e39f608d9aa1c8a088a01b4e8dedd44b50d"
     },
     "libarchive": {
         "release": "3.8.11",
@@ -1679,7 +1679,7 @@
     },
     "libcupsfilters": {
         "release": "2.2.1",
-        "commit": "54293dfb413570b64a9ab580e53573b13de10652"
+        "commit": "beec37080981b598ad712ca4dd81443c4c6fa594"
     },
     "libdaemon": {
         "release": "0.14"
@@ -1749,7 +1749,7 @@
     },
     "libffi": {
         "release": "3.8.2",
-        "commit": "11ce72839c2d3245fecdde5ec89d041fff3d9624"
+        "commit": "000e6b6b641017616715e2d78ae1e6fdb0423ca6"
     },
     "libfm": {
         "unstable": "1.4.1",
@@ -1816,7 +1816,7 @@
     },
     "libical": {
         "release": "4.0.8",
-        "commit": "e2ca87a6032ecdaedf5284c48e950ddc4bf32444"
+        "commit": "0de3134623bbde89cb887181fe2c92fc446f17e2"
     },
     "libice": {
         "release": "1.1.2",
@@ -1938,7 +1938,7 @@
     },
     "libpcap": {
         "release": "1.11.1",
-        "commit": "993e324303039266b72367eeab8970005beb88e4"
+        "commit": "ed9ba26cc006dda87f61e697dad9a26cba621a69"
     },
     "libpciaccess": {
         "release": "0.19",
@@ -1997,7 +1997,7 @@
     },
     "libraw": {
         "release": "0.22.3",
-        "commit": "4ebe3c74767b979d35736d8de029a9ccf594acd3"
+        "commit": "1ff8b4c4d8c3f752971b8304cc17ed0b532a276e"
     },
     "librest": {
         "release": "0.10.2",
@@ -2026,7 +2026,7 @@
     },
     "libsecret": {
         "release": "0.21.8.2",
-        "commit": "5d8ecd1b144d38555e5556054b18f8fe47039150"
+        "commit": "da839436404e1db3d49a249abee37001f098c506"
     },
     "libsigcplusplus": {
         "3": "3.8.1",
@@ -2102,7 +2102,7 @@
     },
     "libunwind": {
         "release": "1.8.3",
-        "commit": "9c7fea9fe89ff56dcfa48e285093feba74873ec4"
+        "commit": "ca055f41c5c507d1f57bd42cca6c4ec1e0cde5ba"
     },
     "liburcu": {
         "release": "0.15.7",
@@ -2111,7 +2111,7 @@
     "libusb": {
         "unstable": "1.0.30",
         "release": "1.0.30",
-        "commit": "98321c67031f78cb3f9ae38dd0b2994f300e69e4"
+        "commit": "689b8b2b1bb342129d9744375166800f8f21f0c1"
     },
     "libutempter": {
         "release": "1.2.3",
@@ -2139,7 +2139,7 @@
     },
     "libvpx": {
         "release": "1.17.0",
-        "commit": "a533e17b320a95dbc59bf86a0226a775cab9037a"
+        "commit": "7455465ef1632664cbf1cddb010af8fd59bb4f98"
     },
     "libvterm": {
         "release": "0.3.3"
@@ -2150,7 +2150,7 @@
     },
     "libwebp": {
         "release": "1.6.0",
-        "commit": "ea347f42c4e748e7c991f7f5c12043dcca84c966"
+        "commit": "b7bd6648c98da11d04f5b84a8fd641ec2938902c"
     },
     "libx11": {
         "release": "1.8.14",
@@ -2334,7 +2334,7 @@
     },
     "linux-firmware": {
         "release": "20261124",
-        "commit": "bfe9528e23f715e3659166da1f776d96f63e8157"
+        "commit": "5ae5dd3d6a31683276d787cfb35e26fb18532ca9"
     },
     "linux-pam": {
         "release": "1.7.4",
@@ -2345,7 +2345,7 @@
         "next": "20261202",
         "mainline": "7.4-rc5",
         "longterm": "6.18.66",
-        "commit": "d06ce6f1eb5eeffd4ebcfde345dc34a98131d106"
+        "commit": "007722b8211f7b34fdf21b1e6a9c32497633ea29"
     },
     "little-cms": {
         "release": "2.20",
@@ -2354,7 +2354,7 @@
     "llvm": {
         "unstable": "23.1.7",
         "release": "23.1.7",
-        "commit": "c99f32ca9e5361a2006927ca6839a4eb93832d0e"
+        "commit": "9cd8e5542954ccd19aed6011d54a9f8ff852bb3b"
     },
     "lmdb": {
         "release": "1.0.3"
@@ -2411,7 +2411,7 @@
     },
     "lxml": {
         "release": "6.2.1",
-        "commit": "b0e0b563b24885a9e2141a721bb1377094337418"
+        "commit": "7f25557e3045328aea99d07c23c058c70543dad5"
     },
     "lynx": {
         "release": "2.9.3"
@@ -2462,11 +2462,11 @@
     },
     "mango": {
         "release": "0.19.9",
-        "commit": "7489df105e834e80b5a58d3bb90b86ac39d0236d"
+        "commit": "cd31d29523f4490ba438ea7a3a88cd883598bf24"
     },
     "man-pages": {
         "release": "6.20",
-        "commit": "7df866003504b674424eebad71a6b291fb42bc07"
+        "commit": "a8e1820619eb596a849f6ab858be446f9b2968d2"
     },
     "mariadb": {
         "unstable": "13.1.1",
@@ -2497,7 +2497,7 @@
     },
     "mediawiki": {
         "release": "1.47.0",
-        "commit": "4b62051c9bd9cd88d79233b6997910289c84881f"
+        "commit": "0c687f52eac93a4469cfe528bc59a9c08beac103"
     },
     "melonds": {
         "release": "1.1",
@@ -2509,7 +2509,7 @@
         "commit": "70e45065178032a186a998440dd577f4f1a8b087"
     },
     "mercurial": {
-        "release": "7.2.5"
+        "release": "7.2.6"
     },
     "mesa-demos": {
         "release": "9.0.0",
@@ -2517,7 +2517,7 @@
     },
     "mesa": {
         "release": "26.3.1",
-        "commit": "661ad1064c7364bedf3110df527352fa0ad95b64"
+        "commit": "a3982fc94d9863a17f71cf6397ae38199727e1ce"
     },
     "meson": {
         "release": "1.12.1",
@@ -2562,11 +2562,11 @@
     },
     "monero": {
         "release": "0.18.5.4",
-        "commit": "4e838fba13ff4f0f279b072d9ab60c38af7a94b6"
+        "commit": "46d789f84b6ccc366573a6200c54ccf704914397"
     },
     "monkeytype": {
         "release": "26.43.0",
-        "commit": "6082f156eda51661cea0b622333884f171486164"
+        "commit": "8757ee0fb85de5afede079cc2a6cdee7aa100c1e"
     },
     "monomod": {
         "release": "22.07.31.01",
@@ -2587,8 +2587,8 @@
         "release": "4.0.1"
     },
     "mpd": {
-        "release": "0.25",
-        "commit": "410b3a5b30fab6c8c8b4b9289a4df0ff2515ea0f"
+        "release": "0.25.1",
+        "commit": "1fa5ddd2ae3aa79df349d41c28fda7e69aaab58e"
     },
     "mpfr": {
         "release": "4.2.2",
@@ -2599,7 +2599,7 @@
     },
     "mpv": {
         "release": "0.42.0",
-        "commit": "6a981983120a7008d206bfd754837749ab8ea128"
+        "commit": "97f1d50712d2f1256a6a99a5031a91ba9804e65b"
     },
     "mrustc": {
         "release": "0.12.0",
@@ -2626,7 +2626,7 @@
     },
     "mupdf": {
         "release": "1.28.7",
-        "commit": "e4f61c832779ab96b9264f9362e1f394c9cd05e0"
+        "commit": "0aefc5fda2dafeca9b7d3ea9375af65c5777e4fb"
     },
     "mupen64plus-audio-sdl": {
         "release": "2.6.0",
@@ -2634,7 +2634,7 @@
     },
     "mupen64plus-core": {
         "release": "2.6.0",
-        "commit": "daae68e2cc871cef4ac76e162c173894d052a28d"
+        "commit": "f215da56a150683005813e6795ed473a4d45bf2f"
     },
     "mupen64plus-input-sdl": {
         "release": "2.6.0",
@@ -2753,7 +2753,7 @@
     },
     "niri": {
         "release": "26.04",
-        "commit": "81367d1c9ba94ad7b137ef4efab6549057e7b7e3"
+        "commit": "6a6a6a79e010e4e89f48f9b0df511268c8231219"
     },
     "nlohmann-json": {
         "release": "3.12.0",
@@ -2768,7 +2768,7 @@
         "22": "22.23.5",
         "20": "20.20.2",
         "release": "26.14.0",
-        "commit": "9cf1a9c6c2182466554284ac47ff633377ba47c6"
+        "commit": "42a47bafb51ed21764cd8158cf2a740637713c4b"
     },
     "noise-suppression-for-voice": {
         "release": "1.22",
@@ -2809,11 +2809,11 @@
     },
     "numpy": {
         "release": "2.5.5",
-        "commit": "744cbe9133741f740da7a548d1ef6f873c4b0fcf"
+        "commit": "660310cc4df2038b7225d4c7c60dfbfab2d7a198"
     },
     "nushell": {
         "release": "0.117.0",
-        "commit": "5de41a0f90c85dc36a3ec5814f5d593d8c079c49"
+        "commit": "63ee0a2f03d9420312350aff344ff91c32ae3ae9"
     },
     "nvchecker": {
         "release": "2.22",
@@ -2866,7 +2866,7 @@
     },
     "opencv": {
         "release": "5.1.0",
-        "commit": "7b8011cda0496982d4f7c79c7c4bcef2f9aa11f4"
+        "commit": "b081cec72ba4daa03417760a1cbe973783566a9e"
     },
     "openjpeg": {
         "release": "2.5.4",
@@ -2874,7 +2874,7 @@
     },
     "openldap": {
         "release": "2.7.2",
-        "commit": "bfd8eedc9e669e6a7677dd77d1b65a6744662145"
+        "commit": "6176b531e933cee8c6a8ebc4ddbe7f0d581de025"
     },
     "openssh": {
         "release": "10.6p2",
@@ -2886,16 +2886,16 @@
     },
     "opentimeline": {
         "release": "0.18.1",
-        "commit": "363d71e8a98626df89dc2762c3768666dc3f7c2f"
+        "commit": "802d79bf2d924c846d37e131fca35e8b2d0b270e"
     },
     "openttd": {
         "unstable": "16.0-RC2",
         "release": "15.3",
-        "commit": "d5f029cce7f5a1f1c215f71a4057d5abc8acf1ee"
+        "commit": "4c3a17f2cbcac3cad89167e278dec382f960c41c"
     },
     "opus": {
         "release": "1.6.1",
-        "commit": "20d68ddd27e124a046f77b27c9cc7b97e9605044"
+        "commit": "de57d4903d224102243cb94f52cd1b4f50417779"
     },
     "orbiton": {
         "release": "2.75.0",
@@ -2903,7 +2903,7 @@
     },
     "ostree": {
         "release": "2026.7",
-        "commit": "5ce0736bb4bc04cac27f6877f5c2ad2e94e9d84a"
+        "commit": "91a4ea846860b8c9719b4e1d634ff068614496c9"
     },
     "outfieldr": {
         "release": "1.1.1",
@@ -3372,7 +3372,7 @@
     "perl": {
         "unstable": "5.45.5",
         "release": "5.44.0",
-        "commit": "245465790346cc517051d1e50cb8f8adca88561b"
+        "commit": "234eb25561c01ee9a1c88c252dbaa52d07c91785"
     },
     "perl/v": {
         "release": "0.23"
@@ -3407,7 +3407,7 @@
     "php": {
         "unstable": "8.6.1rc1",
         "release": "8.6.0",
-        "commit": "69425d5443fee90f2890e9b8dba4906d45d142c6"
+        "commit": "2ed5f0e709be64d43bee2f1c860af4a2325530d4"
     },
     "picom": {
         "release": "13",
@@ -3424,7 +3424,7 @@
     "pipewire": {
         "unstable": "1.6.12",
         "release": "1.6.12",
-        "commit": "ae08e4b5619623de715106050db57b904e03e214"
+        "commit": "4dfae311fd0aac7159e5e42be2ec6bb2309e3833"
     },
     "pixman": {
         "release": "0.46.4",
@@ -3498,7 +3498,7 @@
     },
     "prismlauncher": {
         "release": "12.0.0",
-        "commit": "dfad519012416f5fd21aa56b7323333d5c15d9d7"
+        "commit": "c45e6663eb54a089af0c74e49eaff3eac667d35c"
     },
     "procmail": {
         "release": "3.24",
@@ -3511,7 +3511,7 @@
     "proftpd": {
         "unstable": "1.3.9f",
         "release": "1.3.9f",
-        "commit": "e6a2c57146da7d1e28bdd417a8757ba30bd0a9d6"
+        "commit": "a2eb62f08cd56cacf2911fbbdca7390efd4fb5f1"
     },
     "protobuf-c": {
         "release": "1.5.2",
@@ -3651,7 +3651,7 @@
     },
     "python/maturin": {
         "release": "1.16.0",
-        "commit": "0796ba6b87ae6d0d769b35f735f1d4afaf7ab2f4"
+        "commit": "a4c50b8c42abc840d2aa578f21f4929777f876dd"
     },
     "python/meson-python": {
         "release": "0.22.1",
@@ -3667,7 +3667,7 @@
     },
     "python/pathspec": {
         "release": "1.1.1",
-        "commit": "314090e201875aa534a59dd30a28f21e8854fb55"
+        "commit": "a9b143ae4c58282182e2d86dd5236545fdba301d"
     },
     "python/platformdirs": {
         "release": "4.14.9",
@@ -3723,7 +3723,7 @@
     },
     "python/pyproject-metadata": {
         "release": "0.12.1",
-        "commit": "042f67597cd09fe5f3eeb538f6534a80458e544b"
+        "commit": "b605f14d919951524f24dbac63a03f648cc8d4ad"
     },
     "python/pyserial": {
         "release": "3.5",
@@ -3767,7 +3767,7 @@
     },
     "python/sentry-sdk": {
         "release": "3.0.2",
-        "commit": "8a36252c4753e0bdc14470e7c0e26044508657c7"
+        "commit": "1429f0b128139ad3f63f1abca16118ae3f7f6d17"
     },
     "python/setuptools-rust": {
         "release": "1.14.0",
@@ -3848,7 +3848,7 @@
     },
     "python/uv": {
         "release": "0.13.12",
-        "commit": "68d13fb9d6529197074916a830f1942c99c94337"
+        "commit": "4c12a0c7b9dd541cc6fc18e89eb5e9d4a7a9e0fd"
     },
     "python/vcs_versioning": {
         "release": "2.6.0",
@@ -3857,7 +3857,7 @@
     "python": {
         "unstable": "3.16.0a2",
         "release": "3.15.2",
-        "commit": "b40f5b9fc3993952ffe32ac14f622ba3373c55a3"
+        "commit": "64c20ffa92f1710baa683bf85559b408fcf7349a"
     },
     "python/webencodings": {
         "release": "0.5.1",
@@ -3873,7 +3873,7 @@
     },
     "qemu": {
         "release": "11.1.4",
-        "commit": "fbb87b0d358a3e8ab11d59bcdf80ac34c97f6e3e"
+        "commit": "f210851c088e477e9b79fa906b60c4f15a8bb011"
     },
     "qpdf": {
         "release": "12.4.2",
@@ -3886,7 +3886,7 @@
     "qt": {
         "5": "5.15.19",
         "release": "6.12.1",
-        "commit": "e8801fbab1c2ee03413da9d5964d2593cc8713bf"
+        "commit": "6c9dc8245a79b61bda0e5cc2b2aa88bdd314c154"
     },
     "quazip": {
         "release": "1.7.2",
@@ -3966,7 +3966,7 @@
     },
     "rsync": {
         "release": "3.5.2",
-        "commit": "4da56401d84048095793652deecac02f80ca8d3f"
+        "commit": "02e630a20fb96174a9ac80828081e555e756cfb7"
     },
     "rtmpdump": {
         "release": "2.6",
@@ -3979,7 +3979,7 @@
     "ruby": {
         "unstable": "4.1.0-preview1",
         "release": "4.0.10",
-        "commit": "845bca0acb4388bf2d92a3c7cd774e1f8f34f09b"
+        "commit": "da234ef6cade3309d163e0cbeaaf616f3367b377"
     },
     "rust/anyhow": {
         "release": "1.0.105",
@@ -3987,7 +3987,7 @@
     },
     "rust/axum": {
         "release": "0.8.9",
-        "commit": "216d1aebdd00e94fcd0ca0af8561dcdc42a899de"
+        "commit": "9d0c417f08036b91174971dab4ed562e15a418c1"
     },
     "rust-bindgen": {
         "release": "0.73.2",
@@ -4024,7 +4024,7 @@
     "rust": {
         "release": "1.100.1",
         "nightly": "2026-12-03",
-        "commit": "a8e6cff860164451493592a5cd65861d84a47218"
+        "commit": "293002876b94641455223bc2f545294ad6c2d23d"
     },
     "r": {
         "release": "4.6.2"
@@ -4085,7 +4085,7 @@
     },
     "sdl": {
         "release": "3.4.22",
-        "commit": "0504f9331e012293ac0ae6944726c52cc9082cd8"
+        "commit": "01eb912a305f62784f30555b743219ee803bf2b4"
     },
     "seatd": {
         "release": "0.9.3",
@@ -4127,12 +4127,12 @@
         "release": "0.6.3"
     },
     "shaderc": {
-        "release": "2026.4",
+        "release": "2026.5",
         "commit": "f2b6a3c29947cc265ec8792768fcb3a56e50dd2d"
     },
     "shadow": {
         "release": "4.20.4",
-        "commit": "3dbda82be6f89236785fa003986b0cd671be2f18"
+        "commit": "fe169da6edff5098aea972c032619a06f5375c62"
     },
     "shared-mime-info": {
         "release": "2.5.1",
@@ -4148,7 +4148,7 @@
     },
     "simde": {
         "release": "0.8.2",
-        "commit": "a31a0ba141b92994b30ce217c7c7f390112624bf"
+        "commit": "bf2fb00bf8cfbfe8826540b58a64f45aaee68787"
     },
     "simdutf": {
         "release": "9.5.1",
@@ -4176,7 +4176,7 @@
     },
     "smartmontools": {
         "release": "7.5",
-        "commit": "5f6dba16ea9377cc2c2b5b8558c03f783e41d79f"
+        "commit": "e7b292e034b0384390d95da9e6044008c3f337d9"
     },
     "smproxy": {
         "release": "1.0.8",
@@ -4214,7 +4214,7 @@
     },
     "sphinx": {
         "release": "9.2.0",
-        "commit": "793bb7e01c2196250d2ac644d6cc85af3efb53b9"
+        "commit": "5aff16e012d07a738c4590c9da01d9118dc27eaa"
     },
     "spirv-headers": {
         "sdk": "1.4.363.0",
@@ -4227,11 +4227,11 @@
     "spirv-tools": {
         "sdk": "1.4.363.0",
         "release": "2026.4",
-        "commit": "ce1291d6b94ff29a7421c8bb9a67c3c2bc224f79"
+        "commit": "830a7a2006fa8351c7484d5523efd0914b5d7eb3"
     },
     "sqlite": {
         "release": "3.54.1",
-        "commit": "d95803c19c86b05661c747bf07a7d07adc0c6297"
+        "commit": "68b8d1b110de7c4427f0fe088e7cb135305ef4b7"
     },
     "squashfs-tools": {
         "release": "4.7.5",
@@ -4272,11 +4272,11 @@
     },
     "sudo-rs": {
         "release": "0.2.15",
-        "commit": "92c65a856bcb16bd03775131f69d5ea074ca4a38"
+        "commit": "d707c41d2ebfd412cfb946cf1906c2c3fac368a9"
     },
     "sudo": {
         "release": "1.9.17p2",
-        "commit": "b61bd4c886b1147a8418a9f60bb0bffa89dbcc49"
+        "commit": "a7380df3fe05e5a556900cb9e140937600988aec"
     },
     "svt-av1": {
         "unstable": "4.3.0",
@@ -4320,7 +4320,7 @@
     },
     "systemd": {
         "release": "262.2",
-        "commit": "25e17857ccbbc1328de022a46016d0aa68139437"
+        "commit": "23be4a0c871e05f02224e5d9a94393e9944b03df"
     },
     "sysvinit": {
         "release": "3.18",
@@ -4387,7 +4387,7 @@
     },
     "tldraw": {
         "release": "5.7.0",
-        "commit": "984a364f203b4c379deae1d16393c42d101a2ca6"
+        "commit": "3e7a4c47af1478a0289e5ea8fd4672ba22d5cceb"
     },
     "tllist": {
         "release": "1.1.0",
@@ -4422,15 +4422,15 @@
     },
     "typst": {
         "release": "0.15.1",
-        "commit": "b8b81c1f1a97cf89f984bcade3422933575e95ed"
+        "commit": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2"
     },
     "tz": {
         "release": "2026f"
     },
     "ublock": {
-        "unstable": "1.77.5b6",
+        "unstable": "1.77.5b7",
         "release": "1.77.4",
-        "commit": "019698f8652f4c62b95637b698db3e1df20ba46c"
+        "commit": "fdca595c268830f8c71f0f33c064864adfda44ed"
     },
     "uchardet": {
         "release": "0.0.8",
@@ -4506,7 +4506,7 @@
     "util-linux": {
         "unstable": "2.42.4",
         "release": "2.42.4",
-        "commit": "e8d2f3e0337d9369a1e06014997945639cc21a46"
+        "commit": "e840a17ee4d9a9232d64d35d8d4c66baabae615a"
     },
     "util-macros": {
         "release": "1.20.2",
@@ -4523,7 +4523,7 @@
     },
     "vat": {
         "release": "3.3.5",
-        "commit": "6bd511fa41520d78d9aa84884d5cca5411f44346"
+        "commit": "7edfd34cb6cf1f762841bbebb607a8a82fdb43e3"
     },
     "velox": {
         "release": "0.0.3",
@@ -4538,8 +4538,8 @@
         "commit": "5a88ee7b80ca64991079f53bc0ded5ef23093180"
     },
     "vim": {
-        "release": "9.2.1456",
-        "commit": "c549bd9fe9a14444b2f5fd8bb292fa3b20368218"
+        "release": "9.2.1458",
+        "commit": "554b91e290fd8f6a9aeda43918e941d92732d9af"
     },
     "violentmonkey": {
         "release": "2.50.3",
@@ -4647,12 +4647,12 @@
     },
     "wireplumber": {
         "release": "0.5.19",
-        "commit": "8ce3d1af2afecde8d1f4ecc44755a6d46fe6f9e0"
+        "commit": "c338d6de18972d66efa54a92dc89a322f8af5e15"
     },
     "wireshark": {
         "unstable": "5.1.0rc0",
         "release": "5.0.0",
-        "commit": "fdeb037c181f9e53899471c5fd4176a3bf0c06b9"
+        "commit": "792c6ca84e5fa6070f03bf202d3eb10fab6e501d"
     },
     "wl-clipboard": {
         "release": "2.3.0",
@@ -4663,7 +4663,7 @@
     },
     "wlroots": {
         "release": "0.20.2",
-        "commit": "f5c44b24c7fca85e2be99857675014c32dd8daf3"
+        "commit": "56be6364ea40d69a6036a2b578fee80620d511cf"
     },
     "wlr-randr": {
         "release": "0.5.0",
@@ -4778,11 +4778,11 @@
     },
     "xdg-desktop-portal-hyprland": {
         "release": "1.5.0",
-        "commit": "2dc24a656d87d2ca3ec76bea96b8b2efe56f086b"
+        "commit": "ab25d91b0666f5cb45409b64a4d1e3b4fdd52262"
     },
     "xdg-desktop-portal": {
         "release": "1.22.1",
-        "commit": "61d620f0728a8d77ae241d4c3c33213f1340b692"
+        "commit": "58e715e4b6366ac72ba311730195c3195604a459"
     },
     "xdg-desktop-portal-wlr": {
         "release": "0.9.0",
@@ -4980,9 +4980,9 @@
         "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0"
     },
     "xz": {
-        "unstable": "5.8.4",
-        "release": "5.8.4",
-        "commit": "c5257f9d7e8af4282f6455aadaff34a95e92b159"
+        "unstable": "5.8.5",
+        "release": "5.8.5",
+        "commit": "59fe283691c0d18793e3aad43cdf45ea700a3972"
     },
     "yajl": {
         "release": "2.1.0",
@@ -4998,7 +4998,7 @@
     },
     "yt-dlp": {
         "release": "2026.11.23",
-        "commit": "74783ff0fa868813bbecce7f9ba6e1c964e4ca8d"
+        "commit": "6ec0efa13776281ec417469a220a102d0dc8d529"
     },
     "yyjson": {
         "release": "0.13.0",
@@ -5014,7 +5014,7 @@
     },
     "zig": {
         "release": "0.17.1",
-        "commit": "cc0d77bdf3f98c11960f2e054cfc6be2343883bb"
+        "commit": "1261d08ffd93df457a6d2cb3b07df343228b3a39"
     },
     "zip": {
         "unstable": "3.1c",
