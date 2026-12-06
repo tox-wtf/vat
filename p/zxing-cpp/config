@@ -1,4 +1,8 @@
 upstream="gh:zxing-cpp/zxing-cpp"
 
 :commit  () { :; }
-:release () { :; }
+:release () {
+    fetch() {
+        defgitrelease | grep -vF pod
+    }
+}
