@@ -89,14 +89,14 @@ befunge-93	release	2.25
 bind-utils	commit	20e4187f07e24bd63c8f8c46efa34d6315af2a25
 bind-utils	release	9.20.32
 bind-utils	unstable	9.21.29
-binutils	commit	8d3d32dffdbb694b06ae1ddc2a3b4643162da78a
+binutils	commit	375607906b04c9203f1f1f73d901cdfb467df7d2
 binutils	release	2.47
 bison	release	3.8.2
 blender	4.2	4.2.23
 blender	4.5	4.5.18
 blender	commit	322b32c6356a3eb85a78b3a3d7151f6478610f55
 blender	release	5.3.1
-blfs	commit	e2a6ac0c5e483f6e1881260de1eee6a828810031
+blfs	commit	fa2831e864d6da4c19a14ad8f4ab1d75542fe90e
 blfs	release	13.1
 bluefish	release	2.4.2
 bluez	commit	fc302ab6774cbf2ad20bd7a020bb0eff353863de
@@ -172,7 +172,7 @@ clisp	commit	af626b0a6dbc733b3399cb792f429b9eaf4a16b4
 clisp	release	2.49.95
 clucene	commit	e8e3d20f20da5ee3e37d347207b01890829a5475
 clucene	release	2.3.3.4
-cmake	commit	d03d3633f1e79661c875880f30629a3b62742057
+cmake	commit	17447c396d87ecdfcb0043a08d678295716ff493
 cmake	release	4.5.2
 cmake	unstable	4.5.2
 cmark	commit	67e04302ad37a169f76fc2460ad54ccf6577f85f
@@ -203,7 +203,7 @@ cups-pk-helper	commit	355ea9ce47d4bb053f43b74ac8f179f4609071a4
 cups-pk-helper	release	0.2.7
 cups	commit	4c9379559d3db3544b2caff1e6f99c5187b14881
 cups	release	2.4.21
-curl	commit	7074e95a7417c10b975017f868c16aafb9abe98c
+curl	commit	9bcdb217baf812d1fe30c75ab1ab1119c0857f94
 curl	release	8.24.0
 curl	unstable	8.24.0
 cyrus-sasl	commit	f44b13d74b62d7c1c09dbba065bc76c2e74ce74e
@@ -236,7 +236,7 @@ diffutils	release	3.12
 docbook-sgml	release	4.5
 docbook-xml	release	4.5
 docbook-xsl	release	1.79.2
-dolphin-emu	commit	b54b775ed98729f93816f3fcfeaf658ea590e643
+dolphin-emu	commit	35ac3a3a4245b32ac52cca60a8d33a63e73018ac
 dolphin-emu	release	2612
 dolphin	commit	ca790362e9d5e1a85361e56e75e2ec51f7f34f50
 dolphin	release	26.12.0
@@ -295,7 +295,7 @@ ell	release	0.83
 elogind	commit	1dcc49d68a4569a5714a69655ea7c5e1645af54a
 elogind	release	257.16
 elogind	unstable	257.16
-emacs	commit	6bf7bbd998e5117233223e020a66792f5fa274a8
+emacs	commit	a344b334efb0d5e41e2e2dd3994838521d2e2556
 emacs	release	31.1
 emacs	unstable	31.2-rc2
 enchant	commit	b05d12edaa055b89dd365146548fba04fd4f550f
@@ -328,7 +328,7 @@ fcft	commit	4594e88ca44f6d4a90ae817409479994edc674b6
 fcft	release	3.4.0
 fcitx5-anthy	commit	48a82dab6946fdcfe4fd5e92cafbca3bce9cbd33
 fcitx5-anthy	release	5.1.12
-fcitx5-chinese-addons	commit	b50bebae75a84910f9fc22a44fde142e078902af
+fcitx5-chinese-addons	commit	4823bc1c0de16944ada0fc003b63c8073f4a327f
 fcitx5-chinese-addons	release	5.1.16
 fcitx5-configtool	commit	5175d12755fee6e64cc663a7e3fa8e899a950047
 fcitx5-configtool	release	5.1.18
@@ -360,7 +360,7 @@ ffmpeg	4	4.4.9
 ffmpeg	5	5.1.11
 ffmpeg	6	6.1.7
 ffmpeg	7	7.1.6
-ffmpeg	commit	77904f367974fe80eea8c7f1ee89bfdc3d854273
+ffmpeg	commit	d65878e7c9faa64797dcbed7d0a9ba478ac559fe
 ffmpeg	release	9.1
 ffmpeg	unstable	9.2-dev
 fftw	commit	a7b679c528330cf6258253d6dcf5ec90552e6c93
@@ -387,9 +387,9 @@ flit	commit	98db9ce28f770ba0d1beece09de3381d5004cb64
 flit	release	4.2.0
 floorp	commit	383b47fe0d907e559cf509424dce78be121adee4
 floorp	release	12.21.6
-fluidsynth	commit	9a6d7c0df06dc87aa2f6ea302b00c4a89ba087df
+fluidsynth	commit	1e1217238d18a60f29ea850159f8893bddd8c532
 fluidsynth	release	2.6.4
-fmt	commit	5d055cbd9e2c0200f9af107f92a9328d6dff0f86
+fmt	commit	efb638441aaba10140d5f5946de433f55b2ff4fd
 fmt	release	12.2.1
 font-adobe-utopia-type1	commit	65cbf23308402be64b8b52ca5511bf97dfebd5fc
 font-adobe-utopia-type1	release	1.0.5
@@ -419,7 +419,7 @@ freebee	commit	f82ac6325632e66f9771656a4064455155e25dbb
 freeglut	commit	9306405d405e77b978e067a46b193ce524b1d6fe
 freeglut	release	3.8.0
 freeglut	unstable	3.8.0
-freetype	commit	7f8530a61d4619cccd20009ad41bcd578703d71f
+freetype	commit	d0fdad7d55ff5fe7a3360906686f11d48450b6b7
 freetype	release	2.15.0
 fribidi	commit	15393e4937aa95bcf865d92143735746aeb654fa
 fribidi	release	1.0.18
@@ -431,7 +431,7 @@ gavinhoward/bc	commit	b4adae35e48df3cd530bdf7a877bfd339e357f12
 gavinhoward/bc	release	7.0.3
 gavinhoward/bc	unstable	7.1.0
 gawk	release	5.4.2
-gcc	commit	c0d4da96be7d9d643b5a33cc4e624d871294fa9a
+gcc	commit	0bc2c6eeb6edf74fe182e4c7cfe47c62cbb66966
 gcc	release	16.2.0
 gcc	unstable	17
 gcr	commit	b1fb09bd2e59225e495fd305629c60318a93189b
@@ -443,7 +443,7 @@ gd/betterinfo	commit	3614ca771441f577893417e827b5b0950dc6d193
 gd/betterinfo	release	4.5.2
 gd/betterinfo	unstable	4.5.2
 gdbm	release	1.26
-gdb	commit	8d3d32dffdbb694b06ae1ddc2a3b4643162da78a
+gdb	commit	375607906b04c9203f1f1f73d901cdfb467df7d2
 gdb	release	18.1
 gd/cleanstartpos	commit	5064a03d16a9c4c9d63e720d273459c89914d46c
 gd/cleanstartpos	release	2.2.2
@@ -565,7 +565,7 @@ go/charm/bubbletea	commit	5fa601554ac54b88b389c6a313866229d1f07bac
 go/charm/bubbletea	release	2.4.1
 go/charm/freeze	commit	65acb1e1daed1e6f6989496e15a803b256fdda3a
 go/charm/freeze	release	0.2.2
-go/charm/glow	commit	6ede681f674bf55802295860dd53cd43cdbfb50e
+go/charm/glow	commit	dd18503e7722868ff72c7c0bff10eeab7685dbb6
 go/charm/glow	release	3.1.0
 go/charm/gum	commit	b4a8eceee6552a61d683934ff736b998e3d4c80b
 go/charm/gum	release	2.0.2
@@ -716,7 +716,7 @@ icu	commit	37111b824325da8a7d0500c7073372d2d65c0334
 icu	release	79.1
 icu	unstable	79.1
 idle-lisa-emu	release	26
-imagemagick	commit	29eb12125fb41678a141ffaea41e07256d4096ca
+imagemagick	commit	0dda60c09e9143c9abb2df5de903805f813ab94e
 imagemagick	release	7.1.2.39
 imv	commit	7dc0ddad88dcda466067028bea319216e40d4cbe
 imv	release	5.0.1
@@ -752,7 +752,7 @@ iw	commit	974751d4fd466b91892826908866050baa62dc3c
 iw	release	6.17
 jansson	commit	f45949628af4dedf148f3d806407f44eb17d8872
 jansson	release	2.15.1
-jaq	commit	6ff4cef8c8ed6ad4bcf6684771e5776786896cfc
+jaq	commit	6d0ed431329898b465792640f1186b81fbcda80c
 jaq	release	3.2.0
 jasper	commit	a4f9dbafc650dbf6d131a7a0e5a8c2f0a9fbdd44
 jasper	release	4.3.0
@@ -846,7 +846,7 @@ libbsd	release	0.12.2
 libbytesize	commit	5889c3a712881c8ffdbd7e2e372bcb7bfaec38d9
 libbytesize	release	2.12
 libcanberra	release	0.30
-libcap	commit	aa76401a0e43dd824e8d6367bf9b22ed4feed0d2
+libcap	commit	6c252eb9825d76f2e22f67cb29e44b8dcbed247e
 libcap	release	2.78
 libcloudproviders	commit	f00b94b1cc0739fa1c9d6085e94bc3d0c6590344
 libcloudproviders	release	0.4.2
@@ -1190,7 +1190,7 @@ linux	next	20261221
 linux	stable	7.3.11
 little-cms	commit	2083d97c885ee844bb4a3376fd916a3ffffd10b2
 little-cms	release	2.20
-llvm	commit	d79044f545fd3c332dcc5b283621ba84d77ced6e
+llvm	commit	5905284722f1c8ac00e8a3b0561cf76463b176e9
 llvm	release	23.1.8
 llvm	unstable	23.1.8
 lmdb	release	1.0.4
@@ -1218,10 +1218,10 @@ lua	unstable	5.5.1
 lvm2	release	2.03.44
 lxappearance	commit	975270d5d4910093b8fa3ca0d905216b49317220
 lxappearance	release	0.6.4
-lxml	commit	e02cba6784d13c45fae57e1b9aa42dee2b0fd291
+lxml	commit	a70ea7c2ba13979ccb81471932585a815994e7b0
 lxml	release	6.2.1
 lynx	release	2.9.3
-lz4	commit	8d4f9ef7a677b44f8d8ef086ce390f101314071d
+lz4	commit	af87ef7001418b7c903bb917bc9b0b5599496696
 lz4	release	1.12.0
 lzip	release	1.26
 lzop	release	1.04
@@ -1258,7 +1258,7 @@ mc	commit	875ee98d946305cab79c87246eee85c82361f3d5
 mc	release	4.8.33
 mdadm	commit	19b1e4fdc7acde4565bba82f2ea6fa8ba0ba7c24
 mdadm	release	4.6
-mediawiki	commit	18a0cf464b417665e84d65bd9d3e88515fac6e93
+mediawiki	commit	79710c4b814ce4a7de6e509026ca795dde7e2bb0
 mediawiki	release	1.47.2
 melonds	commit	068ef39083b4983819ee4ee25c748ff4be59f049
 melonds	release	1.1
@@ -1268,18 +1268,18 @@ menu-cache	unstable	1.1.1
 mercurial	release	7.2.6
 mesa-demos	commit	944dc93e84ce7218913dda14381e461cace0a8a4
 mesa-demos	release	9.0.0
-mesa	commit	dd5574cdd7788214e386b100aff669afe0bd6594
+mesa	commit	c2ebefca4442424139ee59c81d806b2be3d48db9
 mesa	release	26.3.3
 meson	commit	0b86e8fc56c2b94aaec76f910da58b4e8909353b
 meson	release	1.13.1
 mew	commit	a01673d76ec6474f1101f3a6d8b6ecc6a8479cf9
 mew	release	1.0
-mgba	commit	4b0b815051b97b143739e2d53254c586dc40adc7
+mgba	commit	b880d4dcb9bd3e7ea87837da05cf252caf8449f0
 mgba	release	0.11.0
 millennium	commit	fe289a49632d4d54e0e5ce0bde6c111f8f3ed5bb
 millennium	release	3.10.0
 millennium	unstable	3.10.0
-mingw-w64	commit	2aeb43e89abc9b92f1b0f19ec388b7bb0a3fa3d9
+mingw-w64	commit	cc7d6e835e67573675ed3834771fa94c2188523e
 mingw-w64	release	14.0.0
 minicom	commit	58cd462e5a36ca3f71fd64883a55c008e74097f7
 minicom	release	2.11.1
@@ -1337,7 +1337,7 @@ mupen64plus-video-rice	commit	d59b63b2edf8a6946ec47be645ad62a75ad7b3aa
 mupen64plus-video-rice	release	2.6.0
 musl	commit	7813e9119eb5fe681b6750b8a033a0490bca0941
 musl	release	1.2.6
-mutt	commit	e3707044ae97f6b3d678c2d476720397a01a1182
+mutt	commit	48277567a6eae328fd63d1894549f3b6c225f9e2
 mutt	release	2.5
 mypaint-brushes	commit	08da4a48a4b63f2e0f3303942d7c21da8479ea9f
 mypaint-brushes	release	2.0.2
@@ -1404,7 +1404,7 @@ notification-daemon	release	3.20.0
 noto-cjk	commit	f8d157532fbfaeda587e826d4cd5b21a49186f7c
 noto-emoji	commit	3f09871afd5de7289104b2feb6192f5c196af32a
 noto-emoji	release	2.051
-notofonts	commit	927c66893c0e66891357875a401c6191729a8883
+notofonts	commit	08a5a5754f1c3f50860e46818dcc46c8f0878099
 notofonts	release	2026.12.01
 npth	commit	d4e067d96c5e868e5208613f37dfacaab4298d7c
 npth	release	1.8
@@ -1414,7 +1414,7 @@ nss	release	3.135
 ntfs-3g	commit	02314e9497e4144da4b6625046f04d37e8f9f8ee
 ntfs-3g	release	2026.12.17
 ntp	release	4.2.8p18
-numpy	commit	0eb560c6dffac4213394427ca40b6fa82ed58535
+numpy	commit	506924f675cf461a8a87626f849f687a7a075899
 numpy	release	2.5.5
 nushell	commit	0fe8a7651d5cba2e2ebf7b3c8c4baf9fee1fea16
 nushell	release	0.118.0
@@ -1441,7 +1441,7 @@ oksh	commit	15f69e430e27eebee4dd9eb5c1fd570804ab15bd
 oksh	release	7.9
 oniguruma	commit	f95747b462de672b6f8dbdeb478245ddf061ca53
 oniguruma	release	6.9.10
-openal	commit	c240aa6d46a3c44dcfb955e44f3c7cfb13e42c8e
+openal	commit	16d068266f564d0f45ef8bc3ba862bb3708d250b
 openal	release	1.25.2
 opencl-headers	commit	7bb4d0f409b4f8087e1a978f67f508d6fe9f2e7f
 opencl-headers	release	2026.12.21
@@ -1451,7 +1451,7 @@ openjpeg	commit	8314119b067c0fc77834731168daaebd379fdb12
 openjpeg	release	2.5.4
 openldap	commit	4bee7ce2d2db131e071753120cd71ed07988542f
 openldap	release	2.7.2
-openssh	commit	01365dfb9f9856c41c050cfbb6b4f30ffcdb277b
+openssh	commit	aa470a523bcdec04c4c2c01a7dfd77aaeffc6d8f
 openssh	release	10.6p2
 openssl	commit	7c7d4fdd966d4b73fb65ca769f433797120854b3
 openssl	release	4.1.1
@@ -1490,7 +1490,7 @@ pciutils	release	3.15.0
 pcmanfm	commit	5d5859c00a94e2d05df7e645503c112f2503a45e
 pcmanfm	release	1.4.0
 pcmanfm	unstable	1.4.0
-pcre2	commit	4f51bb7a506f8e2c7b89cfe08a8c07c832f5ad50
+pcre2	commit	bef2466fcca9ec2df7f272eef16c4fb9529bcc8d
 pcre2	release	10.50
 pcsc	commit	62515ca72e0a5618d2779e8825719f496d2f8c8c
 pcsc	release	2.5.5
@@ -1702,7 +1702,7 @@ proftpd	release	1.3.9g
 proftpd	unstable	1.3.9g
 protobuf-c	commit	4719fdd7760624388c2c5b9d6759eb6a47490626
 protobuf-c	release	1.5.2
-protobuf	commit	c2c00b06c58f0ec284a9d4254ef90265bb0c1032
+protobuf	commit	472c1b2753ae61edfc2f56b2214136d3458ed0a5
 protobuf	release	37.1
 psmisc	commit	f3b51bdc90b6b5cb610528cce3d8262a932d50f0
 psmisc	release	23.7
@@ -1758,7 +1758,7 @@ python/hatch	commit	8ba1ac26edf0f088dc5d4efd69d8c70cd33c1737
 python/hatch	release	1.18.2
 python/html5lib	commit	fd4f032bc090d44fb11a84b352dad7cbee0a4745
 python/html5lib	release	1.1
-python/idna	commit	f92222c5881d50c9cfe7efcac0bd48c52b177fad
+python/idna	commit	90dd38fc89ac02e34ca94e679f90b70945342149
 python/idna	release	3.22
 python/imagesize	commit	c9fad0c2b2962ef66b272ea82877f7030a839946
 python/imagesize	release	2.0.2
@@ -1776,7 +1776,7 @@ python/msgpack	commit	93d8e18796bc09c4384915a50ebd5eae85d52645
 python/msgpack	release	1.2.4
 python/packaging	commit	219904a1428b96bf7031d11738dc45b42c241b2b
 python/packaging	release	26.4
-python/pathspec	commit	169a961b9527ac51e4d583b056798f49799ed5ca
+python/pathspec	commit	1966f2bfefc28c759354885841a1ac378bee73cb
 python/pathspec	release	1.1.1
 python/platformdirs	commit	17cc55352f7b0392be5ef000e87e70afb51692fb
 python/platformdirs	release	4.16.0
@@ -1808,7 +1808,7 @@ python/pyproject-metadata	commit	b1c01552bf3bb7406020d546a6a737178d104111
 python/pyproject-metadata	release	0.12.1
 python/pyserial	commit	a5c48d445fbc1943d4fabf8d9090a50fda3172fd
 python/pyserial	release	3.5
-python/pytest	commit	eccdf3e55b5701fc05ac7b0361fb377b65b07695
+python/pytest	commit	883742c37a18e430cde28c3b20d4c23477cca8c5
 python/pytest	release	9.2.0
 python/pytz	commit	7eadfa35de4557c1b3486be8496cc7f6052daca6
 python/pytz	release	2026.6
@@ -1826,7 +1826,7 @@ python/scour	commit	0609c596766ec98e4e2092b49bd03b802702ba1a
 python/scour	release	0.38.2
 python/semantic-version	commit	2cbbee3154d9011cee873ae3a020cd17c669f6df
 python/semantic-version	release	2.10.0
-python/sentry-sdk	commit	5b827c434e2076df28ef708c0ac14cbc8b63fad9
+python/sentry-sdk	commit	3c1be1be7b98a4ddae893769926f3b2cda43b595
 python/sentry-sdk	release	3.1.0
 python/setuptools-rust	commit	9009f3056f63d05349cc23e9c096b3bda28066f2
 python/setuptools-rust	release	1.14.0
@@ -1871,7 +1871,7 @@ python/uv	commit	26bb5c78b06c26b55bf29f766eeb5ab703ad0f1d
 python/uv	release	0.14.0
 python/vcs_versioning	commit	944ee2e974b9682246120366ac90b618af4ae27c
 python/vcs_versioning	release	2.6.0
-python	commit	31a22fdd2c3fea62adf53a96517c04481441b9ee
+python	commit	9faf43efa37e4c14137ede35226c8b886a588a84
 python	release	3.15.3
 python	unstable	3.16.0a3
 python/webencodings	commit	513de30767127a7b34a7b3218358206b41c6135f
@@ -1893,9 +1893,9 @@ quazip	commit	2e2d636c84b29f0435d38730c974c55e4179bc55
 quazip	release	1.7.2
 quickshell	commit	9b0f339b19057f4731bf3b48293307d7ef241671
 quickshell	release	0.3.2
-raptor	commit	6577a95809eeecce9a54fa4ecd81ef59b573f1ca
+raptor	commit	1ce705b5d143ebd5646de13db10d8bb437ae8946
 raptor	release	2.0.16
-rasqal	commit	7277388cc4053d6ec34a10a6543fba244133c915
+rasqal	commit	2bdf02dac21a590b567f23d172712844998dbd74
 rasqal	release	0.9.33
 ratpoison	commit	db94d4971d8dcae736cf5246ef7d0454aa345ac0
 ratpoison	release	1.4.9
@@ -1906,7 +1906,7 @@ re2	release	2026.12.08
 readline	commit	f95e81428a77b37d83e56c0c7099956e8a7adfc8
 readline	release	8.3.6
 readline	unstable	8.3.6
-redland	commit	748e1a388bdfb60c2b49236579f3288bf6cca28a
+redland	commit	9e20237a9f33edc170d48bb7d9829d0bc603aecb
 redland	release	1.0.17
 rhash	commit	3f34a07e513b6ef252210bcd5b8b2d0b1221cdcb
 rhash	release	1.4.7
@@ -1933,7 +1933,7 @@ rtmpdump	commit	138fdb258d9fc26f1843fd1b891180416c9dc575
 rtmpdump	release	2.6
 rubberband	commit	4b373f4502b64ce33aaceb7a6b1fe6283e070715
 rubberband	release	4.0.0
-ruby	commit	129813d6985e5c5658b1d1344072b26cbf4679dd
+ruby	commit	3ad5a9ee727790c20b55cc142e8aa3f7d17e1eff
 ruby	release	4.1.0
 ruby	unstable	4.1.0
 rust/anyhow	commit	cc48547d550d5af399e0eab1a09e4f302ed86f5e
@@ -1950,13 +1950,13 @@ rust/serde	commit	8efca92505350244fc238dedb719d9d28b00bb21
 rust/serde	release	1.0.230
 rust/syn	commit	bf9c6c3923f583e5d27662eb4878d9047e5ef1b3
 rust/syn	release	3.0.12
-rust/thiserror	commit	5adebb8ab5958c6e23710e8c2d9522032a6f5757
-rust/thiserror	release	2.0.26
+rust/thiserror	commit	563313521c16fdc56ace4165939971896474100d
+rust/thiserror	release	2.0.27
 rust/tokio	commit	96a844a2f519b94690bba31e7f7d526339e3933f
 rust/tokio	release	1.55.1
 rust/tracing	commit	17d0fa510b78aa9c2a896aa7acd7e3210be71884
 rust/tracing	release	0.1.45
-rust	commit	69d1f356ef897d81becf3a29c0cfa47f9e467a63
+rust	commit	8ef94ed76b11b93ad5dd7fd369b63cd6cd24ac17
 rust	nightly	2026-12-28
 rust	release	1.101.0
 r	release	4.6.2
@@ -1986,7 +1986,7 @@ sdl2-compat	commit	1f40170f6021316a8aa34d1338dfd8e81d4d9b84
 sdl2-compat	release	2.32.76
 sdl2_net	commit	3f71afea10adffde4744286e1c434957ea220c68
 sdl2_net	release	3.2.0
-sdl	commit	d41fef40d74ecd63378130b8f820f2c8a24809c8
+sdl	commit	75af700f6e3c28a3939ec16dce2d61d2031ca987
 sdl	release	3.4.22
 seatd	commit	92b1617c50f710699b3a6db6b0cd8197bf3f62ca
 seatd	release	0.9.3
@@ -2060,7 +2060,7 @@ spirv-llvm-translator	release	23.1.4
 spirv-tools	commit	8d1dab26c05c1074957935926f234ebc7f70c0f2
 spirv-tools	release	2026.5
 spirv-tools	sdk	1.4.370.0
-sqlite	commit	8a76202d64b84b0fb2a4f28b7b7e228b3fd328a0
+sqlite	commit	6289b69ffb28df09df5c6b5848c5d2c2c64e6829
 sqlite	release	3.55.0
 squashfs-tools	commit	3bd46f82c9163459bd78cbe6917e595ac2459a7d
 squashfs-tools	release	4.7.5
@@ -2086,8 +2086,8 @@ sudo	release	1.9.17p2
 svt-av1	commit	e3d63405f9ba8219913a7276c2c47d10e5d022fe
 svt-av1	release	4.3.0
 svt-av1	unstable	4.3.0
-swappy	commit	389271d767f6ff417401c715c4f13491877839e2
-swappy	release	1.8.0
+swappy	commit	548ade265b75bbfd993949c72d1395da151da9b0
+swappy	release	1.9.0
 swc	commit	e4ce1677c1c40af905253a81f025773822f567ea
 swig	commit	025ddcaafb1784089a6dd140593061dfa41ca5c1
 swig	release	4.5.1
@@ -2207,7 +2207,7 @@ vala	release	0.56.19
 vala	unstable	0.57.0
 valgrind	commit	d250beb8486ecf5cb6861556a217e242ace6f681
 valgrind	release	3.28.1
-vat	commit	652883c28f2e88aed7ed30085f33b59667be9b6a
+vat	commit	b262bdf187dbde0ac51a2ea60a43b10738d333ee
 vat	release	3.3.5
 velox	commit	40b3f9c58edcc35efe3d37ffed50b067dbd431b8
 velox	release	0.0.3
@@ -2215,7 +2215,7 @@ versort	commit	f8418099e7a81a9a2b0637d965e1ac030e375f39
 versort	release	0.3.2
 vesktop	commit	1fa14377b7ad008a27e6358fb940fb03558b5d83
 vesktop	release	1.7.3
-vim	commit	9d295590fa0677c5c3956c04d15c7033dd470079
+vim	commit	e1995bc9a77f25873afb48c9ae72c4540f7d1efd
 vim	release	9.2.1611
 violentmonkey	commit	453044449cb3c4fd48a534ea917768ee24ccde82
 violentmonkey	release	2.50.7
